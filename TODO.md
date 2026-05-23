@@ -1,0 +1,3 @@
+- [x] Add CSS for fitness-themed gradient background to app.py
+- [x] Attempted to run the Streamlit app; encountered pip installation issue
+- [ ] Correct any errors if found during testing (pip needs to be installed first)
